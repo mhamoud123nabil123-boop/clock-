@@ -1,0 +1,100 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #991c1f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.clock{
+    
+    background-color: black;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    position: relative;
+    border: 5px solid #333;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+img{
+    width: 80px;
+    position: absolute;
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+.clock div{
+    color: white;
+    font-size: 24px;
+    position: absolute;
+}
+.clock .tewelve{
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.clock .six{
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.clock .three{
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.clock .nine{
+    left: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.circle{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.circle::before{
+    content: "";
+    background-color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    box-shadow: 0 5px 5px rgba(51, 51, 51, 0.3);
+    z-index: 4;
+}
+
+.circle div{
+    width: 7px;
+    background-color: #991c1f;
+    height: 120px;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+    position: absolute;
+    transform-origin: bottom center;
+    bottom: 50%;
+    z-index: 3;
+    box-shadow: 0 5px 5px rgba(60, 60, 60, 0.8);
+}
+
+.circle .hours{
+    height: 80px;
+}
+.circle .minutes{
+    height: 100px;
+}
